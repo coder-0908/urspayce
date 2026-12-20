@@ -1,0 +1,15 @@
+name = "exp2_top_k"
+description = "Experiment 2 - top-k 3 / 5 / 10"
+kind = "ofat"
+
+[baseline]
+strategy = "dense"
+top_k = 5
+chunk_size = 500
+chunk_overlap = 50
+
+[[variants]]
+top_k = 3
+
+[[variants]]
+top_k = 10

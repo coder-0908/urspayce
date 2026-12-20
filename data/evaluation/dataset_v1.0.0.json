@@ -1,0 +1,218 @@
+{
+  "dataset_version": "1.0.0",
+  "corpus_manifest_sha256": "9adf9a7a3b796f3adc08d318013ddfab44f90c052665561494fc2395b0a82e09",
+  "created_at": "2026-12-17",
+  "questions": [
+    {
+      "id": "q-001",
+      "question": "What time does the main telescope dome open on a clear night?",
+      "category": "factoid",
+      "answerable": true,
+      "split": "dev",
+      "expected_answer": "20:30 UTC",
+      "expected_doc_ids": [
+        "26498c542567"
+      ],
+      "evidence": [
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "The main telescope dome opens at 20:30 UTC every clear night."
+        }
+      ]
+    },
+    {
+      "id": "q-002",
+      "question": "How long are raw spectral files kept?",
+      "category": "factoid",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "18 months",
+      "expected_doc_ids": [
+        "26498c542567"
+      ],
+      "evidence": [
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "Raw spectral files are kept for 18 months."
+        }
+      ]
+    },
+    {
+      "id": "q-003",
+      "question": "What is the nominal pressure of the cooling loop?",
+      "category": "factoid",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "2.4 bar",
+      "expected_doc_ids": [
+        "479f069985c2"
+      ],
+      "evidence": [
+        {
+          "doc_id": "479f069985c2",
+          "page": null,
+          "quote": "The cooling loop nominal pressure is 2.4 bar."
+        }
+      ]
+    },
+    {
+      "id": "q-004",
+      "question": "What format do sample identifiers use?",
+      "category": "factoid",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "K-YYYY-NNNN",
+      "expected_doc_ids": [
+        "c2a0caef118a"
+      ],
+      "evidence": [
+        {
+          "doc_id": "c2a0caef118a",
+          "page": null,
+          "quote": "Sample identifiers use the format K-YYYY-NNNN."
+        }
+      ]
+    },
+    {
+      "id": "q-005",
+      "question": "Which weather conditions close the observatory dome?",
+      "category": "explanatory",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "Wind above 45 km/h or lightning within 20 km.",
+      "expected_doc_ids": [
+        "26498c542567"
+      ],
+      "evidence": [
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "The dome closes automatically when wind speed exceeds 45 km/h."
+        },
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "Lightning within 20 km also closes the dome."
+        }
+      ]
+    },
+    {
+      "id": "q-006",
+      "question": "How many kWh does the backup battery bank store?",
+      "category": "numerical",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "120 kWh",
+      "expected_doc_ids": [
+        "479f069985c2"
+      ],
+      "evidence": [
+        {
+          "doc_id": "479f069985c2",
+          "page": null,
+          "quote": "The backup battery bank stores 120 kWh."
+        }
+      ]
+    },
+    {
+      "id": "q-007",
+      "question": "Within how many seconds does the diesel generator start after mains power fails?",
+      "category": "numerical",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "12 seconds",
+      "expected_doc_ids": [
+        "479f069985c2"
+      ],
+      "evidence": [
+        {
+          "doc_id": "479f069985c2",
+          "page": null,
+          "quote": "When mains power fails, the diesel generator starts within 12 seconds and carries the full test cell load."
+        }
+      ]
+    },
+    {
+      "id": "q-008",
+      "question": "How long are intake records and raw spectral files retained?",
+      "category": "multi_hop",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "Intake records: seven years; raw spectral files: 18 months.",
+      "expected_doc_ids": [
+        "c2a0caef118a",
+        "26498c542567"
+      ],
+      "evidence": [
+        {
+          "doc_id": "c2a0caef118a",
+          "page": null,
+          "quote": "Intake records are retained for seven years."
+        },
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "Raw spectral files are kept for 18 months."
+        }
+      ]
+    },
+    {
+      "id": "q-009",
+      "question": "When must the Lead Analyst review the shift logs?",
+      "category": "explanatory",
+      "answerable": true,
+      "split": "dev",
+      "expected_answer": "Within 48 hours of each observing night.",
+      "expected_doc_ids": [
+        "26498c542567"
+      ],
+      "evidence": [
+        {
+          "doc_id": "26498c542567",
+          "page": null,
+          "quote": "The Lead Analyst reviews the shift logs within 48 hours of each observing night."
+        }
+      ]
+    },
+    {
+      "id": "q-010",
+      "question": "How often is the cooling loop checked?",
+      "category": "ambiguous",
+      "answerable": true,
+      "split": "test",
+      "expected_answer": "Every 14 days.",
+      "expected_doc_ids": [
+        "479f069985c2"
+      ],
+      "evidence": [
+        {
+          "doc_id": "479f069985c2",
+          "page": null,
+          "quote": "The cooling loop receives a visual inspection every 14 days."
+        }
+      ]
+    },
+    {
+      "id": "q-011",
+      "question": "What is the phone number of the observatory director?",
+      "category": "unanswerable",
+      "answerable": false,
+      "split": "test",
+      "expected_answer": null,
+      "expected_doc_ids": [],
+      "evidence": []
+    },
+    {
+      "id": "q-012",
+      "question": "Which company manufactured the diesel generator?",
+      "category": "unanswerable",
+      "answerable": false,
+      "split": "test",
+      "expected_answer": null,
+      "expected_doc_ids": [],
+      "evidence": []
+    }
+  ]
+}

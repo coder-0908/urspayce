@@ -1,0 +1,3 @@
+ragas              # faithfulness cross-check (Advanced)
+matplotlib         # static report figures
+pip-audit          # dependency vulnerability scan

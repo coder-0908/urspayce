@@ -1,0 +1,17 @@
+name = "exp1_chunk_size"
+description = "Experiment 1 - chunk size 300 / 500 / 800 tokens (overlap = 10%)"
+kind = "ofat"
+
+[baseline]
+strategy = "dense"
+top_k = 5
+chunk_size = 500
+chunk_overlap = 50
+
+[[variants]]
+chunk_size = 300
+chunk_overlap = 30
+
+[[variants]]
+chunk_size = 800
+chunk_overlap = 80

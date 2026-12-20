@@ -1,0 +1,12 @@
+name = "exp4_rerank"
+description = "Experiment 4 (optional) - hybrid with vs. without cross-encoder reranker"
+kind = "ofat"
+
+[baseline]
+strategy = "hybrid"
+top_k = 5
+chunk_size = 500
+chunk_overlap = 50
+
+[[variants]]
+reranker = "cross-encoder"

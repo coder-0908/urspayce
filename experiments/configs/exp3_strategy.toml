@@ -1,0 +1,15 @@
+name = "exp3_strategy"
+description = "Experiment 3 - retrieval strategy dense / bm25 / hybrid"
+kind = "ofat"
+
+[baseline]
+strategy = "dense"
+top_k = 5
+chunk_size = 500
+chunk_overlap = 50
+
+[[variants]]
+strategy = "bm25"
+
+[[variants]]
+strategy = "hybrid"

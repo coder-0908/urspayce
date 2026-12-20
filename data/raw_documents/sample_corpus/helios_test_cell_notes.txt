@@ -1,0 +1,9 @@
+Helios Test Cell Safety Notes
+
+These notes describe a fictional test cell and are sample documentation for the RAG Answer Quality Lab.
+
+The cooling loop nominal pressure is 2.4 bar. An automatic emergency vent opens when loop pressure reaches 3.1 bar. The cooling loop receives a visual inspection every 14 days.
+
+The backup battery bank stores 120 kWh. When mains power fails, the diesel generator starts within 12 seconds and carries the full test cell load.
+
+At least two qualified staff must be present whenever the test cell is energised. Test cell logs are stored for three years.

@@ -1,0 +1,9 @@
+name = "baseline"
+description = "Baseline: chunk 500/50, dense retrieval, top-k 5, no reranker"
+kind = "ofat"
+
+[baseline]
+strategy = "dense"
+top_k = 5
+chunk_size = 500
+chunk_overlap = 50

@@ -1,0 +1,37 @@
+{
+  "description": "Small synthetic calibration set. Replace with >= 20 human-labelled answers from real runs before trusting calibration numbers.",
+  "samples": [
+    {
+      "id": "cal-001",
+      "question": "What time does the main telescope dome open?",
+      "answer": "The main telescope dome opens at 20:30 UTC every clear night. [S1]",
+      "chunks": [
+        {
+          "chunk_id": "cal-1:0:0",
+          "doc_id": "calibration",
+          "filename": "kestrel_observatory_handbook.md",
+          "page": null,
+          "text": "The main telescope dome opens at 20:30 UTC every clear night."
+        }
+      ],
+      "human_label": "faithful",
+      "notes": "Every claim is supported by the cited source."
+    },
+    {
+      "id": "cal-002",
+      "question": "What time does the main telescope dome open?",
+      "answer": "The main telescope dome opens at 06:00 UTC and always stays open during storms. [S1]",
+      "chunks": [
+        {
+          "chunk_id": "cal-2:0:0",
+          "doc_id": "calibration",
+          "filename": "kestrel_observatory_handbook.md",
+          "page": null,
+          "text": "The main telescope dome opens at 20:30 UTC every clear night."
+        }
+      ],
+      "human_label": "unfaithful",
+      "notes": "Time is contradicted and storm behaviour is unsupported."
+    }
+  ]
+}

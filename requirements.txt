@@ -1,0 +1,21 @@
+# Core runtime — pinned from the first successful install (Python 3.13 venv)
+streamlit==1.68.0
+chromadb==1.5.9
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+pymupdf==2.2
+pydantic==2.14.4
+python-dotenv==1.2.4
+pandas==3.1.2
+plotly==7.2.0
+google-genai==3.11.1
+mistralai==3.12.0
+numpy==2.5.5
+pymongo==4.20.3
+
+# Development
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.7
+mypy==2.5.0
+mongomock==4.3.0

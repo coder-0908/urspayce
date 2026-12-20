@@ -1,0 +1,29 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Freebuff Desktop project metadata
+.freebuff/
+
+# Local data and derived stores
+data/raw_documents/*
+!data/raw_documents/MANIFEST.csv
+!data/raw_documents/sample_corpus/
+data/processed_documents/
+vectorstore/
+.cache/
+logs/
+experiments/results/*/queries.jsonl
+experiments/results/*/config.json
+experiments/results/*/metadata.json
